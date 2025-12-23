@@ -1,0 +1,67 @@
+/* explicação: Um container geral para definir o tamanho da tela. Maximo de 375px pra mobile.
+Width: terá o maximo de 375
+100% de qualquer tela, digamos 500px de tela entao 500 - (1.5rem o paddinx da var * 2 = 3) 
+500 - 48 = 452
+usando o (min) ele vai ter dois valores 
+375 e 452 ele pega sempre o menor (nao pode passar de 375)
+
+
+O mesmo se a tela for menor digamos: 200px - 48 (3rem) = 152 
+375 e 172 ele vai pegar o menor = 172
+ele entende assim que eh uma tela menor e noa forca 375 pq sabe que nao pega
+
+
+perfeito eh um container responsivo ele so noa pode passar de 375 ele precisa caber em todas as telas mas se econrar telas maiores o maximo precisa ser 375 agora se encontrar menores tudo bem vou usar o min para descobrir o tamnaho quefcar e comrparalo com o 375 se ele ficar menor saberei que eh uma tela menor e vou ajusatar para caber dentro dela digamos 152
+*/
+
+
+.container {
+  --max-width: 375px;
+  width: min(var(--max-width), 100% - var(
+  --paddingeixox-laterais) * 2);
+  margin-inline: auto;
+}
+
+@media (width >= 80em) {
+  .container {
+    --max-width: 80rem;
+  }
+
+  .desktop-only {
+    display: initial;
+  }
+
+  .even-columns {
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+  }
+}
+
+
+.desktop-only {
+  display: none;
+}
+
+.even-columns {
+  display: grid;
+  gap: 1rem;
+}
+
+
+.paddingeixoy-base {
+  padding-block: var(--paddingeixoy-base);
+}
+
+.paddingeixoy-divisoes {
+  padding-block: var(--paddingeixoy-divisoes);
+}
+
+.paddingeixoy-dentrocaixa {
+  padding-block: var(--paddingeixoy-dentrocaixa);
+}
+
+.paddingeixox-laterais {
+  padding-inline: var(--paddingeixox-laterais);
+}
+
+
