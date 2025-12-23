@@ -47,6 +47,17 @@ perfeito eh um container responsivo ele so noa pode passar de 375 ele precisa ca
   gap: 1rem;
 }
 
+.flex {
+  display: flex;
+}
+
+.gap-1 {
+  gap: 1rem;
+}
+
+.grid {
+  display: grid;
+}
 
 .paddingeixoy-base {
   padding-block: var(--paddingeixoy-base);
