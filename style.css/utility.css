@@ -22,6 +22,11 @@ perfeito eh um container responsivo ele so noa pode passar de 375 ele precisa ca
   margin-inline: auto;
 }
 
+.desktop-only {
+  display: none;
+}
+
+
 @media (width >= 80em) {
   .container {
     --max-width: 80rem;
@@ -38,10 +43,6 @@ perfeito eh um container responsivo ele so noa pode passar de 375 ele precisa ca
 }
 
 
-.desktop-only {
-  display: none;
-}
-
 .even-columns {
   display: grid;
   gap: 1rem;
@@ -51,8 +52,16 @@ perfeito eh um container responsivo ele so noa pode passar de 375 ele precisa ca
   display: flex;
 }
 
+.itens-center {
+  align-items: center;
+}
+
 .gap-1 {
   gap: 1rem;
+}
+
+.gap-1ponto5 {
+  gap: 1.5rem;
 }
 
 .grid {

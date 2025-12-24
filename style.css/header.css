@@ -1,0 +1,7 @@
+/* pegou o primeiro a que eh o logo e colocou um margin left para preencher e jogar tudo para longe do logo */
+
+header {
+  & a:first-child {
+    margin-right: auto;
+  }
+}
