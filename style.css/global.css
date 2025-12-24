@@ -98,6 +98,11 @@ ul[role="list"] {
   list-style: none;
 }
 
+img {
+  max-width: 100%;
+  display: inline-block;
+}
+
 /* 80 x 16 = 1280 */
 @media (width >= 80em) {
   :root {
